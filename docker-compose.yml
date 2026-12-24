@@ -3,7 +3,8 @@
 # One container: nginx terminates TLS for every *.7gram.xyz subdomain and
 # proxies over the Tailscale network to the home servers:
 #   freddy   (${FREDDY_TAILSCALE_IP})   — nextcloud, immich, authentik, …
-#   sullivan (${SULLIVAN_TAILSCALE_IP}) — emby, *arr stack, …
+#   sullivan (${SULLIVAN_TAILSCALE_IP}) — *arr stack, …
+#   oryx     (100.113.72.63) — emby, parlour
 #
 # TLS certs live in the external `ssl-certs` Docker volume, populated by the
 # CI/CD pipeline (Let's Encrypt wildcard via Cloudflare DNS-01) — same
