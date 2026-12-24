@@ -5,7 +5,7 @@ Standalone **edge server** for `7gram.xyz`: a $5/mo Linode Nanode in Toronto
 Tailscale entry point — and proxies every service over the tailnet to the
 home servers:
 
-- **freddy** (`100.106.65.55`) — Nextcloud, Immich, Home Assistant,
+- **freddy** (`100.106.65.55`) — Nextcloud, Home Assistant,
   Audiobookshelf, Authentik, Uptime Kuma
 - **sullivan** (`100.87.125.19`) — Emby, the *arr stack,
   qBittorrent, Tdarr, Mealie, Grocy, Wiki.js, …
