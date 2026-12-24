@@ -7,7 +7,7 @@ home servers:
 
 - **freddy** (`100.106.65.55`) — Nextcloud, Immich, Home Assistant,
   Audiobookshelf, Authentik, Uptime Kuma
-- **sullivan** (`100.87.125.19`) — Emby, Plex, the *arr stack,
+- **sullivan** (`100.87.125.19`) — Emby, the *arr stack,
   qBittorrent, Tdarr, Mealie, Grocy, Wiki.js, …
 
 **Access model: tailnet-only** (same as freddy's edge today). DNS records
